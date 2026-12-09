@@ -1,8 +1,9 @@
 # Foxtech Robot Quick Navigation
 [GitHub Organization](https://github.com/foxtech-robotics)
+
 ![Foxtech Robot Cover](./img/logo.png)
 
-With profound understanding of the **perception‑decision‑execution** embodied closed‑loop, FOXTECH has built a complete product matrix covering embodied‑intelligence complete‑machine systems, mobile chassis (wheeled / tracked), compound robotic‑arm teaching and operation platforms, as well as multi‑modal multi‑sensor fusion payloads.
+With profound understanding of the perception‑decision‑execution embodied closed‑loop, FOXTECH has built a complete product matrix covering embodied‑intelligence complete‑machine systems, mobile chassis (wheeled / tracked), compound robotic‑arm teaching and operation platforms, as well as multi‑modal multi‑sensor fusion payloads.
 
 Aiming at real‑world deployment pain‑points of embodied intelligence, including complicated cross‑component joint debugging, weak environmental generalization capability and poor hardware reliability, we provide full‑process hardware‑software integrated delivery solutions, from low‑level drivers (ROS / ROS2), environment simulation and high‑precision motion control to secondary‑development SDKs.
 Our products are deeply applied in embodied‑intelligence algorithm validation, cutting‑edge scientific research and teaching, industrial precision inspection, special unmanned operations, and intelligent tasks in complex scenarios.

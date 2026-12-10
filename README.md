@@ -251,7 +251,8 @@ This package is part of the OpenArmX robot‑platform ecosystem, developed for r
 ### FOXTECH
 | Contact | Information |
 |---------|------|
-| 📧 Email | 844219958@qq.com |
-| 📱 Phone / WeChat | +86‑15222800625 |
-| 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
-| 👤 Contact Person | Mr. Zhang |
+| 📧 Email | support1@foxtechrobot.com |
+| 📱 Phone / WhatsApp | +86 186 9812 6104 |
+| 📍 Address | No.1 Plant, HIGHLAND Industrial Park, No.35 Cai Zhi Road, Xuefu Industrial Zone, Xiqing District, Tianjin,China. |
+| 👤 Contact Person | Anni Zhang |
+| 🛒 Get it | [Buy Now](https://store.foxtech.com/search.php?category=&search_query=openarm&section=product&utm_source=github&utm_medium=foxtech-robotics&utm_campaign=badge) ・ [Learn More](https://www.foxtechrobotics.com/search.html?keyword=A2&utm_source=github&utm_medium=foxtech-robotics&utm_campaign=foxtech-robotics) |

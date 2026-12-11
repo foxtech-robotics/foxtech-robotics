@@ -16,16 +16,16 @@ This page summarizes key information of the platform’s core software packages,
 |------|------|
 | [Agility-Robotic-Arm](#1-Agility-Robotic-Arm) | Details on Agility series robots |
 | [OpenFleX](#2-OpenFleX) | This page summarizes key information about the platform's core software packages to help developers quickly find the modules they need. |
-| [openarmx_description](#1-openarmx_description) | Robot URDF/Xacro description and 3D models |
-| [openarmx_ros2](#2-openarmx_ros2) | ROS 2 core libraries and launch configurations (meta‑package) |
-| [openarmx_motor_manager](#3-openarmx_motor_manager) | Graphical motor management and CAN interface utilities |
-| [openarmx_teleop_bimanual](#4-openarmx_teleop_bimanual) | Homogeneous master‑slave teleoperation package |
-| [openarmx_teleop_exo](#5-openarmx_teleop_exo) | Exoskeleton‑device teleoperation package |
-| [openarmx_teleop_vr](#6-openarmx_teleop_vr) | VR‑controller teleoperation pipeline |
-| [openarmx_teleop_vr_apk](#7-openarmx_teleop_vr_apk) | Bridge APK installer for VR end‑devices |
-| [openarmx_tools](#8-openarmx_tools) | Debugging, teaching and parameter‑tuning toolset |
-| [openarmx_vla](#9-openarmx_vla) | VLA data collection, model training and online inference |
-| [openclaw_skill_openarmx_motion_player](#10-openclaw_skill_openarmx_motion_player) | OpenClaw natural‑language motion‑playback skill |
+| [openarmx_description](#3-openarmx_description) | Robot URDF/Xacro description and 3D models |
+| [openarmx_ros2](#4-openarmx_ros2) | ROS 2 core libraries and launch configurations (meta‑package) |
+| [openarmx_motor_manager](#5-openarmx_motor_manager) | Graphical motor management and CAN interface utilities |
+| [openarmx_teleop_bimanual](#6-openarmx_teleop_bimanual) | Homogeneous master‑slave teleoperation package |
+| [openarmx_teleop_exo](#7-openarmx_teleop_exo) | Exoskeleton‑device teleoperation package |
+| [openarmx_teleop_vr](#8-openarmx_teleop_vr) | VR‑controller teleoperation pipeline |
+| [openarmx_teleop_vr_apk](#9-openarmx_teleop_vr_apk) | Bridge APK installer for VR end‑devices |
+| [openarmx_tools](#10-openarmx_tools) | Debugging, teaching and parameter‑tuning toolset |
+| [openarmx_vla](#11-openarmx_vla) | VLA data collection, model training and online inference |
+| [openclaw_skill_openarmx_motion_player](#12-openclaw_skill_openarmx_motion_player) | OpenClaw natural‑language motion‑playback skill |
 
 ---
 

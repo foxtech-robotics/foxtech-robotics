@@ -12,20 +12,55 @@
 
 | 包名 | 简述 |
 |------|------|
-| [openarmx_description](#1-openarmx_description) | 机器人 URDF/Xacro 描述与三维模型 |
-| [openarmx_ros2](#2-openarmx_ros2) | ROS 2 核心库与启动配置（元包） |
-| [openarmx_motor_manager](#3-openarmx_motor_manager) | 图形化电机管理与 CAN 接口工具 |
-| [openarmx_teleop_bimanual](#4-openarmx_teleop_bimanual) | 同构遥操作包 |
-| [openarmx_teleop_exo](#5-openarmx_teleop_exo) | 外骨骼设备遥操作包 |
-| [openarmx_teleop_vr](#6-openarmx_teleop_vr) | VR 手柄遥操作链路 |
-| [openarmx_teleop_vr_apk](#7-openarmx_teleop_vr_apk) | VR 设备端桥接 APK 安装包 |
-| [openarmx_tools](#8-openarmx_tools) | 调试、示教与参数整定工具集 |
-| [openarmx_vla](#9-openarmx_vla) | VLA 数据采集、模型训练与在线推理 |
-| [openclaw_skill_openarmx_motion_player](#10-openclaw_skill_openarmx_motion_player) | OpenClaw 自然语言动作回放技能 |
+| [Agility-Robotic-Arm](#1-Agility-Robotic-Arm) | Agility 系列机器人详情页 |
+| [OpenFleX](#2-OpenFleX) | 本页汇总了平台核心软件包的关键信息，帮助开发者快速定位所需模块。 |
+| [openarmx_description](#3-openarmx_description) | 机器人 URDF/Xacro 描述与三维模型 |
+| [openarmx_ros2](#4-openarmx_ros2) | ROS 2 核心库与启动配置（元包） |
+| [openarmx_motor_manager](#5-openarmx_motor_manager) | 图形化电机管理与 CAN 接口工具 |
+| [openarmx_teleop_bimanual](#6-openarmx_teleop_bimanual) | 同构遥操作包 |
+| [openarmx_teleop_exo](#7-openarmx_teleop_exo) | 外骨骼设备遥操作包 |
+| [openarmx_teleop_vr](#8-openarmx_teleop_vr) | VR 手柄遥操作链路 |
+| [openarmx_teleop_vr_apk](#9-openarmx_teleop_vr_apk) | VR 设备端桥接 APK 安装包 |
+| [openarmx_tools](#10-openarmx_tools) | 调试、示教与参数整定工具集 |
+| [openarmx_vla](#11-openarmx_vla) | VLA 数据采集、模型训练与在线推理 |
+| [openclaw_skill_openarmx_motion_player](#12-openclaw_skill_openarmx_motion_player) | OpenClaw 自然语言动作回放技能 |
 
 ---
 
-## 1. openarmx_description
+## 1. Agility-Robotic-Arm
+
+**概述**
+Agility-Robotic-Arm是Agility系列机械臂的导航页，包括硬件获取、所需最小依赖包、使用框架等信息。
+
+**包含内容**
+- 系列简介
+- 产品列表
+- 最小依赖
+- 获取途径
+
+**仓库链接**
+https://github.com/foxtech-robotics/Agility-Robotic-Arm
+
+---
+
+## 2. OpenFleX
+
+**概述**
+本页汇总了平台核心软件包的关键信息，帮助开发者快速定位所需模块。
+
+**包含内容**
+- 平台功能展示
+- 场景应用
+- 包索引
+- 产品参数
+- 快速上手
+
+**仓库链接**
+https://github.com/foxtech-robotics/OpenFleX
+
+---
+
+## 3. openarmx_description
 
 **概述**
 OpenArmX 机器人平台的完整 URDF 描述包，提供精确的运动学、动力学和可视化模型，是 ROS 2 环境下所有仿真与控制功能的基础依赖。
@@ -47,7 +82,7 @@ https://github.com/foxtech-robotics/openarmx_description
 
 ---
 
-## 2. openarmx_ros2
+## 4. openarmx_ros2
 
 **概述**
 OpenArmX 的 ROS 2 核心元包，聚合底层硬件驱动、启动配置与 MoveIt 规划配置，是控制真实机械臂或启动仿真环境的主要入口。
@@ -70,7 +105,7 @@ https://github.com/foxtech-robotics/openarmx_ros2
 
 ---
 
-## 3. openarmx_motor_manager
+## 5. openarmx_motor_manager
 
 **概述**
 基于 PySide6 的图形化桌面工具，用于管理 OpenArmX 双臂机器人的 CAN 接口和电机状态，支持同时管理多台机器人。
@@ -93,7 +128,7 @@ https://github.com/foxtech-robotics/openarmx_motor_manager
 
 ---
 
-## 4. openarmx_teleop_bimanual
+## 6. openarmx_teleop_bimanual
 
 **概述**
 ROS 2 遥操作包，以一套 OpenArmX 机械臂作为主控端，实时驱动另一套作为从动端，支持无重力补偿（自由拖动）和带重力补偿（无重力感）两种模式。
@@ -114,7 +149,7 @@ https://github.com/foxtech-robotics/openarmx_teleop_bimanual
 
 ---
 
-## 5. openarmx_teleop_exo
+## 7. openarmx_teleop_exo
 
 **概述**
 将外骨骼设备通过 WebSocket 接入 ROS 2，经过数据解析、关节重定向映射与安全桥接，最终输出双臂关节控制命令驱动 OpenArmX。
@@ -136,7 +171,7 @@ https://github.com/foxtech-robotics/openarmx_teleop_exo
 
 ---
 
-## 6. openarmx_teleop_vr
+## 8. openarmx_teleop_vr
 
 **概述**
 VR 遥操作完整链路，包含 C++ UDP 桥接包与 Python IK 遥操作包，将 VR/OpenXR 手柄数据转化为双臂关节控制命令。
@@ -156,7 +191,7 @@ https://github.com/foxtech-robotics/openarmx_teleop_vr
 
 ---
 
-## 7. openarmx_teleop_vr_apk
+## 9. openarmx_teleop_vr_apk
 
 **概述**
 VR 设备端桥接应用的 APK 安装包仓库，集中分发用于将 VR 手柄数据转发至 openarmx_teleop_bridge_vr 的客户端应用。
@@ -175,7 +210,7 @@ https://github.com/foxtech-robotics/openarmx_teleop_vr_apk
 
 ---
 
-## 8. openarmx_tools
+## 10. openarmx_tools
 
 **概述**
 面向工程调试与示教的工具集合包，各子包可独立编译使用，覆盖关节控制、夹爪调试、参数整定和轨迹录制回放全流程。
@@ -196,7 +231,7 @@ https://github.com/foxtech-robotics/openarmx_tools
 
 ---
 
-## 9. openarmx_vla
+## 11. openarmx_vla
 
 **概述**
 基于 LeRobot 框架的具身智能（VLA）端到端工作流，覆盖多相机遥操作数据采集、ACT 模型训练到在线推理的完整流程。
@@ -218,7 +253,7 @@ https://github.com/foxtech-robotics/openarmx_vla
 
 ---
 
-## 10. openclaw_skill_openarmx_motion_player
+## 12. openclaw_skill_openarmx_motion_player
 
 **概述**
 面向 OpenClaw 平台的 OpenArmX 动作回放技能，用户通过自然语言指定动作名称，技能自动匹配轨迹文件、管理 bringup 并驱动机器人回放。

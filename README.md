@@ -14,6 +14,8 @@ This page summarizes key information of the platform’s core software packages,
 ## Package Index
 | Package Name | Brief Description |
 |------|------|
+| [Agility-Robotic-Arm](#1-Agility-Robotic-Arm) | Details on Agility series robots |
+| [OpenFleX](#2-OpenFleX) | This page summarizes key information about the platform's core software packages to help developers quickly find the modules they need. |
 | [openarmx_description](#1-openarmx_description) | Robot URDF/Xacro description and 3D models |
 | [openarmx_ros2](#2-openarmx_ros2) | ROS 2 core libraries and launch configurations (meta‑package) |
 | [openarmx_motor_manager](#3-openarmx_motor_manager) | Graphical motor management and CAN interface utilities |
@@ -27,7 +29,40 @@ This page summarizes key information of the platform’s core software packages,
 
 ---
 
-## 1. openarmx_description
+## 1. Agility-Robotic-Arm
+
+**Overview**
+Agility-Robotic-Arm is the navigation page for the Agility series robotic arms. It explains how to obtain the hardware, lists the minimum software dependencies, and describes the frameworks used.
+
+**Contents**
+- Series overview
+- Product list
+- Minimum dependencies
+- How to obtain the hardware
+
+**Repository Link**
+https://github.com/foxtech-robotics/Agility-Robotic-Arm
+
+---
+
+## 2. OpenFleX
+
+**Overview**
+This page summarizes key information about the platform's core software packages to help developers quickly find the modules they need.
+
+**Contents**
+- Platform feature demonstrations
+- Application scenarios
+- Package index
+- Product specifications
+- Quick start
+
+**Repository Link**
+https://github.com/foxtech-robotics/OpenFleX
+
+---
+
+## 3. openarmx_description
 **Overview**
 
 A complete URDF description package for the OpenArmX robot platform. It delivers accurate kinematic, dynamic and visualization models, serving as the fundamental dependency for all simulation and control functions within the ROS 2 ecosystem.
@@ -49,7 +84,7 @@ https://github.com/foxtech-robotics/openarmx_description
 
 ---
 
-## 2. openarmx_ros2
+## 4. openarmx_ros2
 **Overview**
 
 The core ROS 2 meta‑package for OpenArmX. It aggregates low‑level hardware drivers, launch configurations and MoveIt planning setups, acting as the primary entry point for controlling physical robotic arms or launching simulation environments.
@@ -72,7 +107,7 @@ https://github.com/foxtech-robotics/openarmx_ros2
 
 ---
 
-## 3. openarmx_motor_manager
+## 5. openarmx_motor_manager
 **Overview**
 
 A PySide6‑based graphical desktop utility for managing CAN interfaces and motor status of OpenArmX dual‑arm robots. Multiple robot units can be managed simultaneously.
@@ -95,7 +130,7 @@ https://github.com/foxtech-robotics/openarmx_motor_manager
 
 ---
 
-## 4. openarmx_teleop_bimanual
+## 6. openarmx_teleop_bimanual
 **Overview**
 
 A ROS 2 teleoperation package. One OpenArmX arm acts as the master device and drives a second slave arm in real‑time. Two modes are available: gravity‑free free‑dragging and gravity‑compensated zero‑gravity manipulation.
@@ -116,7 +151,7 @@ https://github.com/foxtech-robotics/openarmx_teleop_bimanual
 
 ---
 
-## 5. openarmx_teleop_exo
+## 7. openarmx_teleop_exo
 **Overview**
 
 Connects exoskeleton hardware into ROS 2 via WebSocket. It performs data parsing, joint‑retargeting mapping and safety bridging, then outputs dual‑arm joint commands to drive the OpenArmX robot.
@@ -138,7 +173,7 @@ https://github.com/foxtech-robotics/openarmx_teleop_exo
 
 ---
 
-## 6. openarmx_teleop_vr
+## 8. openarmx_teleop_vr
 **Overview**
 
 End‑to‑end VR teleoperation pipeline including a C++ UDP bridge package and a Python IK teleoperation package. It converts pose data from VR / OpenXR controllers into dual‑arm joint control commands.
@@ -158,7 +193,7 @@ https://github.com/foxtech-robotics/openarmx_teleop_vr
 
 ---
 
-## 7. openarmx_teleop_vr_apk
+## 9. openarmx_teleop_vr_apk
 **Overview**
 
 Repository distributing APK installers for the VR‑side bridge application. These client apps forward VR‑controller data toward `openarmx_teleop_bridge_vr`.
@@ -177,7 +212,7 @@ https://github.com/foxtech-robotics/openarmx_teleop_vr_apk
 
 ---
 
-## 8. openarmx_tools
+## 10. openarmx_tools
 **Overview**
 
 A tool suite for engineering debugging and robot teaching. Sub‑packages can be compiled independently. It covers joint control, gripper debugging, parameter tuning and trajectory recording‑and‑playback workflows.
@@ -198,7 +233,7 @@ https://github.com/foxtech-robotics/openarmx_tools
 
 ---
 
-## 9. openarmx_vla
+## 11. openarmx_vla
 **Overview**
 
 End‑to‑end embodied‑intelligence (VLA) workflow built upon the LeRobot framework. It covers multi‑camera teleoperation data collection, ACT‑model training and online inference.
@@ -220,7 +255,7 @@ https://github.com/foxtech-robotics/openarmx_vla
 
 ---
 
-## 10. openclaw_skill_openarmx_motion_player
+## 12. openclaw_skill_openarmx_motion_player
 **Overview**
 
 An OpenClaw‑platform skill for OpenArmX motion playback. Users specify motion names in natural‑language; the skill matches corresponding trajectory files, manages bring‑up procedures and triggers robot trajectory playback.
